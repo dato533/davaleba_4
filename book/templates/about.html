@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block title %}about{% endblock %}
+
+{% block content %}
+    {% for book in books %}
+        <h1>{{ book.author }}</h1>
+        <h2>{{ book.title }}</h2>
+    {% empty %}
+        <h1> books not found </h1>
+    {% endfor %}
+{% endblock %}
